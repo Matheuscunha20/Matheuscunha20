@@ -45,6 +45,7 @@
 | Projeto | O que é | Links |
 |---|---|---|
 | 🐄 **AgroArca** | Gestão rural para qualquer criação: rebanho, sanidade, estoque, financeiro e equipe. ASP.NET Core 8, EF Core, MySQL, 135 testes e CI | [Código](https://github.com/Matheuscunha20/SistemaDeGerenciamentoDeGranja) · [Detalhes](https://www.genesistec.dev.br/projetos/agroarca.html) |
+| 🤖 **Projeto IA · Tio Rex** | IA própria especialista em paleontologia, feita do zero em C# (redes neurais, raciocínio lógico e português, sem bibliotecas de ML). 1.563 testes, em desenvolvimento | [Detalhes](https://www.genesistec.dev.br/projetos/projeto-ia.html) |
 | 🦖 **Dinodex** | Enciclopédia de dinossauros estilo Pokédex com 1.258 espécies, site e app. .NET MAUI Blazor Hybrid no Azure | [Ao vivo](https://dinodex-matheus-b6faeadubchhc9en.chilecentral-01.azurewebsites.net/) · [Detalhes](https://www.genesistec.dev.br/projetos/dinodex.html) |
 | 🃏 **Forja de Heróis** | Estúdio de cartas colecionáveis para um jogo de heróis na Unity. .NET 10, Blazor, PostgreSQL, 314 testes | [Detalhes](https://www.genesistec.dev.br/projetos/forja-de-herois.html) |
 | 📈 **CRM Inteligente** | CRM web para pequenas e médias empresas (em desenvolvimento). .NET 10, Blazor WebAssembly, PostgreSQL | [Código](https://github.com/Matheuscunha20/crm-inteligente) |
