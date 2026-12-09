@@ -1,13 +1,14 @@
 <h1 align="center">Olá, eu sou o Matheus 👋</h1>
 
-<h3 align="center">Estudante de Engenharia de Computação | ERP Assistant | Futuro Analista de Sistemas</h3>
+<h3 align="center">Desenvolvedor C# / .NET · Fundador da <a href="https://www.genesistec.dev.br">GenesisTec</a> · MBA em Engenharia de Software (USP/ESALQ)</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Analista+de+Sistemas+em+forma%C3%A7%C3%A3o;Apaixonado+por+bancos+de+dados+e+l%C3%B3gica+de+sistemas;Estudando+para+concursos+p%C3%BAblicos+%F0%9F%93%9A;Sempre+aprendendo+algo+novo+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/matheus-cunha-dev" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.genesistec.dev.br" target="_blank"><img src="https://img.shields.io/badge/Site-genesistec.dev.br-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black" /></a>
+  <a href="https://www.linkedin.com/in/matheus-cunha-275492160" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:matheu20pereira15@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
@@ -15,10 +16,10 @@
 
 ### 🚀 Sobre mim
 
-- 🎓 Cursando **Engenharia de Computação** (9º semestre) na **UNIVESP**
-- 💼 Atualmente atuo como **Assistente de ERP** na **Agante Tecnologia**, trabalhando com bancos de dados, lógica de sistemas e mapeamento de processos
+- 🎓 Bacharel em **Tecnologia da Informação** pela **UNIVESP**, finalizando **Engenharia de Computação** e cursando **MBA em Engenharia de Software** na **USP/ESALQ**
+- 🚀 Desenvolvo sites, sistemas web e aplicativos sob medida pela **[GenesisTec](https://www.genesistec.dev.br)**
+- 💼 Atuei como **Assistente de ERP** na **Agante Tecnologia** (2024–2025), com bancos de dados, lógica de sistemas e mapeamento de processos
 - 📖 Me preparando para concursos públicos na área de **Análise de Sistemas com ênfase em Cibersegurança**
-- 🛠️ Desenvolvo projetos pessoais em C#, incluindo sistemas de gestão e um Trading Card Game
 - 🔍 Interessado em eletrônica, manutenção de hardware e segurança da informação
 - ⚡ Sempre buscando aprender e evoluir como desenvolvedor
 
@@ -41,9 +42,14 @@
 
 ### 📌 Projetos em destaque
 
-- 🐔 **Sistema de Gestão para Granja Avícola** — aplicação em C# para controle e gestão de produção
-- 🃏 **Trading Card Game** — jogo de cartas desenvolvido em C#
-- 🏢 **Ferramentas de suporte ERP** — automações e melhorias de processo no dia a dia da Agante Tecnologia
+| Projeto | O que é | Links |
+|---|---|---|
+| 🐄 **AgroArca** | Gestão rural para qualquer criação: rebanho, sanidade, estoque, financeiro e equipe. ASP.NET Core 8, EF Core, MySQL, 135 testes e CI | [Código](https://github.com/Matheuscunha20/SistemaDeGerenciamentoDeGranja) · [Detalhes](https://www.genesistec.dev.br/projetos/agroarca.html) |
+| 🦖 **Dinodex** | Enciclopédia de dinossauros estilo Pokédex com 1.258 espécies, site e app. .NET MAUI Blazor Hybrid no Azure | [Ao vivo](https://dinodex-matheus-b6faeadubchhc9en.chilecentral-01.azurewebsites.net/) · [Detalhes](https://www.genesistec.dev.br/projetos/dinodex.html) |
+| 🃏 **Forja de Heróis** | Estúdio de cartas colecionáveis para um jogo de heróis na Unity. .NET 10, Blazor, PostgreSQL, 314 testes | [Detalhes](https://www.genesistec.dev.br/projetos/forja-de-herois.html) |
+| 📈 **CRM Inteligente** | CRM web para pequenas e médias empresas (em desenvolvimento). .NET 10, Blazor WebAssembly, PostgreSQL | [Código](https://github.com/Matheuscunha20/crm-inteligente) |
+
+➡️ Veja todos em **[genesistec.dev.br](https://www.genesistec.dev.br/#projetos)**
 
 ---
 
