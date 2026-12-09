@@ -16,7 +16,7 @@
 
 ### 🚀 Sobre mim
 
-- 🎓 Formado em **Tecnologia da Informação** pela **UNIVESP**, finalizando **Engenharia de Computação** e cursando **MBA em Engenharia de Software** na **USP/ESALQ**
+- 🎓 Bacharel em **Tecnologia da Informação** pela **UNIVESP**, finalizando **Engenharia de Computação** e cursando **MBA em Engenharia de Software** na **USP/ESALQ**
 - 🚀 Desenvolvo sites, sistemas web e aplicativos sob medida pela **[GenesisTec](https://www.genesistec.dev.br)**
 - 💼 Atuei como **Assistente de ERP** na **Agante Tecnologia** (2024–2025), com bancos de dados, lógica de sistemas e mapeamento de processos
 - 📖 Me preparando para concursos públicos na área de **Análise de Sistemas com ênfase em Cibersegurança**
