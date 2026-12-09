@@ -1,6 +1,6 @@
 <h1 align="center">Olá, eu sou o Matheus 👋</h1>
 
-<h3 align="center">Desenvolvedor C# / .NET · Fundador da <a href="https://www.genesistec.dev.br">GenesisTec</a> · Estudante de Engenharia de Computação</h3>
+<h3 align="center">Desenvolvedor C# / .NET · Fundador da <a href="https://www.genesistec.dev.br">GenesisTec</a> · MBA em Engenharia de Software (USP/ESALQ)</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Analista+de+Sistemas+em+forma%C3%A7%C3%A3o;Apaixonado+por+bancos+de+dados+e+l%C3%B3gica+de+sistemas;Estudando+para+concursos+p%C3%BAblicos+%F0%9F%93%9A;Sempre+aprendendo+algo+novo+%F0%9F%9A%80" alt="Typing SVG" />
@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.genesistec.dev.br" target="_blank"><img src="https://img.shields.io/badge/Site-genesistec.dev.br-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black" /></a>
-  <a href="https://www.linkedin.com/in/matheus-cunha-dev" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/matheus-cunha-275492160" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:matheu20pereira15@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
@@ -16,7 +16,7 @@
 
 ### 🚀 Sobre mim
 
-- 🎓 Cursando **Engenharia de Computação** (9º semestre) na **UNIVESP**
+- 🎓 Formado em **Tecnologia da Informação** pela **UNIVESP**, finalizando **Engenharia de Computação** e cursando **MBA em Engenharia de Software** na **USP/ESALQ**
 - 🚀 Desenvolvo sites, sistemas web e aplicativos sob medida pela **[GenesisTec](https://www.genesistec.dev.br)**
 - 💼 Atuei como **Assistente de ERP** na **Agante Tecnologia** (2024–2025), com bancos de dados, lógica de sistemas e mapeamento de processos
 - 📖 Me preparando para concursos públicos na área de **Análise de Sistemas com ênfase em Cibersegurança**
